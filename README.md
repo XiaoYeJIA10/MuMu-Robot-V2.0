@@ -18,11 +18,11 @@
 反面仅需焊接二极管显示的限流电阻和M38双声道的自恢复保险丝
 ![主控板背面.jpg](https://image.lceda.cn/oshwhub/pullImage/65b17e052cc848e9a61fdcc25e9dafe2.jpg)
 3. 将STM32最小系统板和M38模块插上
-![主控板.jpg](https://image.lceda.cn/oshwhub/pullImage/4cd8fedf12554364bece48f40869841a.jpg)
+ ![主控板.jpg](https://github.com/XiaoYeJIA10/Robot-of-STM32/blob/main/image/%E4%B8%BB%E6%8E%A7%E6%9D%BF.jpg)
 4. 配置好语音板
     ①SU-03T模块资料 
 ![image.png](https://image.lceda.cn/oshwhub/pullImage/04b89a4a2d86400aa8e62c4965a0736c.png)
-![语音板.jpg](https://image.lceda.cn/oshwhub/pullImage/89225bd7347a45e68c492d2cb37b124f.jpg)
+![语音板.jpg](https://github.com/XiaoYeJIA10/Robot-of-STM32/blob/main/image/%E8%AF%AD%E9%9F%B3%E6%9D%BF.jpg)
 ![语音板背面.jpg](https://image.lceda.cn/oshwhub/pullImage/504a98529c744f6aaef4b14f295ce6e2.jpg)
     ②实际烧录（采用多合一串口调试器）：
 ![image.png](https://image.lceda.cn/oshwhub/pullImage/6ce34ea4473047149261c2909cadb6ac.png)
@@ -39,7 +39,7 @@
 电量正常电压为3.7V及以上
 ![电量正常情况.jpg](https://image.lceda.cn/oshwhub/pullImage/e3eccb453a9c4179be25d2a824597fd5.jpg)
 电量不足时会断电
-![电量不足情况.jpg](https://image.lceda.cn/oshwhub/pullImage/038c5ae2655f4280bef187f572395a5f.jpg)
+![电量不足情况.jpg](https://github.com/XiaoYeJIA10/Robot-of-STM32/blob/main/image/%E7%94%B5%E9%87%8F%E4%B8%8D%E8%B6%B3%E6%83%85%E5%86%B5.jpg)
 充电指示灯情况
 ![充电指示灯.jpg](https://image.lceda.cn/oshwhub/pullImage/4b2a8dab9c854af4a0ff64d86199c944.jpg)
 8. 蓝牙串口模块连接JDY-31（**此处为串口拓展控制，如不需要可跳过**）
